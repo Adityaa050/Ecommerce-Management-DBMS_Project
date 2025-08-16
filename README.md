@@ -3,9 +3,8 @@
 
 <h1 style="text-align: center">      Ecommerce Database Management System       </h1>
 
-As a part of our University PTU Curriculum, I made this project for Database Management Systems (DBMS)<br>
-This project contains theoretical as well as implementation in backend-SQL and FrontEnd-ReactJs.<br>
-If you liked the repo do :star: it.  
+I made this project for Database Management Systems (DBMS)<br>
+
 
 <br>
 
@@ -182,12 +181,6 @@ for more clear view, click here
 
 <br><br> 
 
-**To get implemented part of above queries  and other details, you can mail me: [abhinav221sk@gmail.com](mailto:abhinav221sk@gmail.com).<br> For any personalized and expedited support, feel free to ping me on [my telegram](https://t.me/qxvjm). (please do mention subject as this repo name). thanks**<br>
-
-#### Contributors
-[SAURABH KISHOR](https://github.com/Saurabh-pec) 
-
-##### Want to support my coding journey? Buy me a coffee and keep the code flowing! [Buy me a Coffee!](https://www.buymeacoffee.com/saurabhkishor ).
 Thanks and I highly appreciate your support.
 
 
